@@ -1,0 +1,153 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+@page { size:A4; margin:0 }
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,sans-serif;color:#F2F7F3;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:20mm 18mm;background:radial-gradient(120% 90% at 15% 0%, oklch(0.27 0.05 170) 0%, oklch(0.19 0.03 168) 60%);page-break-after:always;position:relative;overflow:hidden}
+h1,h2,h3{font-family:Sora,sans-serif;letter-spacing:-0.02em}
+h1{font-size:44pt;line-height:1.02;font-weight:800}
+h2{font-size:20pt;font-weight:700;margin-bottom:6mm}
+h3{font-size:11pt;font-weight:700;margin-bottom:2mm}
+p,li{font-size:9.5pt;line-height:1.6;color:oklch(0.86 0.02 160)}
+.eyebrow{font-size:8pt;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:oklch(0.78 0.17 155);margin-bottom:5mm}
+.grad{background:linear-gradient(135deg,oklch(0.78 0.17 155) 0%,oklch(0.93 0.18 88) 100%);-webkit-background-clip:text;color:transparent}
+.panel{background:oklch(0.23 0.032 168 / .88);border:1px solid oklch(0.32 0.03 170);border-radius:16px;padding:7mm;box-shadow:0 24px 60px -30px rgba(0,0,0,.8)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm}
+.sw .chip{height:24mm;border-radius:12px;border:1px solid oklch(0.32 0.03 170);margin-bottom:2.5mm}
+.swname{font-family:Sora;font-size:9.5pt;font-weight:700}
+.swrole{font-size:8pt;color:oklch(0.73 0.025 165)}
+.swcode{font-size:7.5pt;font-weight:600;color:oklch(0.78 0.17 155);letter-spacing:.02em}
+.dim{color:oklch(0.62 0.02 165);font-weight:500}
+.foot{position:absolute;bottom:12mm;left:18mm;right:18mm;display:flex;justify-content:space-between;font-size:7.5pt;color:oklch(0.6 0.02 165);letter-spacing:.12em;text-transform:uppercase}
+.lock{display:flex;align-items:center;gap:4mm}
+.word{font-family:Sora;font-weight:800;font-size:30pt;letter-spacing:-.02em}
+.cta{display:inline-block;background:oklch(0.78 0.17 155);color:oklch(0.19 0.05 165);border-radius:999px;padding:13px 30px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;font-size:13pt}
+.cta.ghost{background:transparent;border:1px solid oklch(0.32 0.03 170);color:#F2F7F3}
+.row{display:flex;gap:6mm;align-items:center;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;font-size:9pt}
+td,th{text-align:left;padding:2.6mm 0;border-bottom:1px solid oklch(0.3 0.03 170)}
+th{font-size:7.5pt;text-transform:uppercase;letter-spacing:.14em;color:oklch(0.73 0.025 165)}
+ul{padding-left:5mm} li{margin-bottom:1.6mm}
+.bad{color:oklch(0.7 0.18 25);font-weight:700} .good{color:oklch(0.78 0.17 155);font-weight:700}
+.mt{margin-top:6mm}
+</style></head><body>
+
+<div class="page">
+  <div style="height:38mm"></div>
+  <div class="lock" style="margin-bottom:14mm"><svg viewBox="0 0 104 104" width="54" height="54"><path d="M52 0C80.7188 0 104 23.2812 104 52C104 80.7188 80.7188 104 52 104C23.2812 104 0 80.7188 0 52C0 23.2812 23.2812 0 52 0ZM78.2578 22.1641C76.3524 21.5352 74.2579 22.2002 73.0635 23.8125L60.9092 40.2197H43.0908L30.9365 23.8125C29.7423 22.2002 27.6485 21.5355 25.7432 22.1641C23.8377 22.7929 22.5498 24.5735 22.5498 26.5801V40.2197H19.7598C18.3902 40.2199 17.2793 41.3306 17.2793 42.7002C17.2794 44.0697 18.3902 45.1805 19.7598 45.1807H22.5498V51.3799H19.7598C18.3902 51.38 17.2793 52.4908 17.2793 53.8604C17.2794 55.2298 18.3903 56.3407 19.7598 56.3408H22.5498V77.4199C22.5498 79.988 24.6321 82.0703 27.2002 82.0703C29.7682 82.0702 31.8506 79.988 31.8506 77.4199V56.3408H43.458L48.2637 62.8281C49.1406 64.0119 50.5268 64.7099 52 64.71C53.4731 64.7099 54.8594 64.0118 55.7363 62.8281L60.542 56.3408H72.1504V77.4199C72.1504 79.9879 74.2319 82.0701 76.7998 82.0703C79.3678 82.0702 81.4502 79.988 81.4502 77.4199V56.3408H84.2402C85.6096 56.3406 86.7196 55.2297 86.7197 53.8604C86.7197 52.4908 85.6097 51.3801 84.2402 51.3799H81.4502V45.1807H84.2402C85.6097 45.1804 86.7197 44.0697 86.7197 42.7002C86.7197 41.3307 85.6097 40.22 84.2402 40.2197H81.4502V26.5801C81.4502 24.5736 80.1631 22.793 78.2578 22.1641ZM35.1914 45.1807L39.7832 51.3799H31.8506V45.1807H35.1914ZM57.2344 45.1807L52.6426 51.3799H51.3574L46.7656 45.1807H57.2344ZM72.1504 45.1807V51.3799H64.2168L68.8086 45.1807H72.1504Z" fill="oklch(0.78 0.17 155)"/></svg><div class="word grad">Monly</div></div>
+  <div class="eyebrow">Brand Guidelines · v3 · 2026</div>
+  <h1>The visual system<br>behind <span class="grad">Monly</span>.</h1>
+  <p style="margin-top:8mm;max-width:120mm;font-size:11pt">Monly turns dollars and euros into Colombian pesos with live, transparent rates. This document defines the logo lockup, palette, typography, CTA rules and surface language required to reproduce the product's look anywhere.</p>
+  <div class="row mt"><span class="cta">Open Monly</span><span class="cta ghost">See live rate</span></div>
+  <div class="foot"><span>Monly Brand Guidelines</span><span>01</span></div>
+</div>
+
+<div class="page">
+  <div class="eyebrow">01 — Logo</div>
+  <h2>Mark &amp; lockup</h2>
+  <div class="panel"><div class="lock"><svg viewBox="0 0 104 104" width="64" height="64"><path d="M52 0C80.7188 0 104 23.2812 104 52C104 80.7188 80.7188 104 52 104C23.2812 104 0 80.7188 0 52C0 23.2812 23.2812 0 52 0ZM78.2578 22.1641C76.3524 21.5352 74.2579 22.2002 73.0635 23.8125L60.9092 40.2197H43.0908L30.9365 23.8125C29.7423 22.2002 27.6485 21.5355 25.7432 22.1641C23.8377 22.7929 22.5498 24.5735 22.5498 26.5801V40.2197H19.7598C18.3902 40.2199 17.2793 41.3306 17.2793 42.7002C17.2794 44.0697 18.3902 45.1805 19.7598 45.1807H22.5498V51.3799H19.7598C18.3902 51.38 17.2793 52.4908 17.2793 53.8604C17.2794 55.2298 18.3903 56.3407 19.7598 56.3408H22.5498V77.4199C22.5498 79.988 24.6321 82.0703 27.2002 82.0703C29.7682 82.0702 31.8506 79.988 31.8506 77.4199V56.3408H43.458L48.2637 62.8281C49.1406 64.0119 50.5268 64.7099 52 64.71C53.4731 64.7099 54.8594 64.0118 55.7363 62.8281L60.542 56.3408H72.1504V77.4199C72.1504 79.9879 74.2319 82.0701 76.7998 82.0703C79.3678 82.0702 81.4502 79.988 81.4502 77.4199V56.3408H84.2402C85.6096 56.3406 86.7196 55.2297 86.7197 53.8604C86.7197 52.4908 85.6097 51.3801 84.2402 51.3799H81.4502V45.1807H84.2402C85.6097 45.1804 86.7197 44.0697 86.7197 42.7002C86.7197 41.3307 85.6097 40.22 84.2402 40.2197H81.4502V26.5801C81.4502 24.5736 80.1631 22.793 78.2578 22.1641ZM35.1914 45.1807L39.7832 51.3799H31.8506V45.1807H35.1914ZM57.2344 45.1807L52.6426 51.3799H51.3574L46.7656 45.1807H57.2344ZM72.1504 45.1807V51.3799H64.2168L68.8086 45.1807H72.1504Z" fill="#FFFFFF"/></svg><div class="word" style="color:#fff">Monly</div></div>
+  <p style="margin-top:5mm">Primary lockup: the Monly mark in white, sitting to the <b>left</b> of the wordmark. The mark height matches the cap height of the wordmark, with clear space equal to half the mark's width on all sides.</p></div>
+  <div class="grid2 mt">
+    <div class="panel" style="text-align:center"><svg viewBox="0 0 104 104" width="56" height="56"><path d="M52 0C80.7188 0 104 23.2812 104 52C104 80.7188 80.7188 104 52 104C23.2812 104 0 80.7188 0 52C0 23.2812 23.2812 0 52 0ZM78.2578 22.1641C76.3524 21.5352 74.2579 22.2002 73.0635 23.8125L60.9092 40.2197H43.0908L30.9365 23.8125C29.7423 22.2002 27.6485 21.5355 25.7432 22.1641C23.8377 22.7929 22.5498 24.5735 22.5498 26.5801V40.2197H19.7598C18.3902 40.2199 17.2793 41.3306 17.2793 42.7002C17.2794 44.0697 18.3902 45.1805 19.7598 45.1807H22.5498V51.3799H19.7598C18.3902 51.38 17.2793 52.4908 17.2793 53.8604C17.2794 55.2298 18.3903 56.3407 19.7598 56.3408H22.5498V77.4199C22.5498 79.988 24.6321 82.0703 27.2002 82.0703C29.7682 82.0702 31.8506 79.988 31.8506 77.4199V56.3408H43.458L48.2637 62.8281C49.1406 64.0119 50.5268 64.7099 52 64.71C53.4731 64.7099 54.8594 64.0118 55.7363 62.8281L60.542 56.3408H72.1504V77.4199C72.1504 79.9879 74.2319 82.0701 76.7998 82.0703C79.3678 82.0702 81.4502 79.988 81.4502 77.4199V56.3408H84.2402C85.6096 56.3406 86.7196 55.2297 86.7197 53.8604C86.7197 52.4908 85.6097 51.3801 84.2402 51.3799H81.4502V45.1807H84.2402C85.6097 45.1804 86.7197 44.0697 86.7197 42.7002C86.7197 41.3307 85.6097 40.22 84.2402 40.2197H81.4502V26.5801C81.4502 24.5736 80.1631 22.793 78.2578 22.1641ZM35.1914 45.1807L39.7832 51.3799H31.8506V45.1807H35.1914ZM57.2344 45.1807L52.6426 51.3799H51.3574L46.7656 45.1807H57.2344ZM72.1504 45.1807V51.3799H64.2168L68.8086 45.1807H72.1504Z" fill="#FFFFFF"/></svg><h3 style="margin-top:4mm">White on dark</h3><p>Default. Used in app navigation.</p></div>
+    <div class="panel" style="text-align:center"><svg viewBox="0 0 104 104" width="56" height="56"><path d="M52 0C80.7188 0 104 23.2812 104 52C104 80.7188 80.7188 104 52 104C23.2812 104 0 80.7188 0 52C0 23.2812 23.2812 0 52 0ZM78.2578 22.1641C76.3524 21.5352 74.2579 22.2002 73.0635 23.8125L60.9092 40.2197H43.0908L30.9365 23.8125C29.7423 22.2002 27.6485 21.5355 25.7432 22.1641C23.8377 22.7929 22.5498 24.5735 22.5498 26.5801V40.2197H19.7598C18.3902 40.2199 17.2793 41.3306 17.2793 42.7002C17.2794 44.0697 18.3902 45.1805 19.7598 45.1807H22.5498V51.3799H19.7598C18.3902 51.38 17.2793 52.4908 17.2793 53.8604C17.2794 55.2298 18.3903 56.3407 19.7598 56.3408H22.5498V77.4199C22.5498 79.988 24.6321 82.0703 27.2002 82.0703C29.7682 82.0702 31.8506 79.988 31.8506 77.4199V56.3408H43.458L48.2637 62.8281C49.1406 64.0119 50.5268 64.7099 52 64.71C53.4731 64.7099 54.8594 64.0118 55.7363 62.8281L60.542 56.3408H72.1504V77.4199C72.1504 79.9879 74.2319 82.0701 76.7998 82.0703C79.3678 82.0702 81.4502 79.988 81.4502 77.4199V56.3408H84.2402C85.6096 56.3406 86.7196 55.2297 86.7197 53.8604C86.7197 52.4908 85.6097 51.3801 84.2402 51.3799H81.4502V45.1807H84.2402C85.6097 45.1804 86.7197 44.0697 86.7197 42.7002C86.7197 41.3307 85.6097 40.22 84.2402 40.2197H81.4502V26.5801C81.4502 24.5736 80.1631 22.793 78.2578 22.1641ZM35.1914 45.1807L39.7832 51.3799H31.8506V45.1807H35.1914ZM57.2344 45.1807L52.6426 51.3799H51.3574L46.7656 45.1807H57.2344ZM72.1504 45.1807V51.3799H64.2168L68.8086 45.1807H72.1504Z" fill="oklch(0.78 0.17 155)"/></svg><h3 style="margin-top:4mm">Emerald</h3><p>Marketing, favicons, single-colour print.</p></div>
+  </div>
+  <div class="panel mt"><h3>Rules</h3>
+  <ul><li><span class="good">Do</span> keep the mark white in product chrome; the wordmark may use the emerald→gold gradient.</li>
+  <li><span class="good">Do</span> maintain minimum size: 20&nbsp;px mark height on screen, 6&nbsp;mm in print.</li>
+  <li><span class="bad">Don't</span> recolour the mark outside white, emerald or full black.</li>
+  <li><span class="bad">Don't</span> stack, rotate, outline, or add effects to the lockup.</li>
+  <li><span class="bad">Don't</span> place the lockup on light or busy backgrounds without a dark panel behind it.</li></ul></div>
+  <div class="foot"><span>Logo</span><span>02</span></div>
+</div>
+
+<div class="page">
+  <div class="eyebrow">02 — Colour</div>
+  <h2>Core palette</h2>
+  <div class="grid4"><div class="sw"><div class="chip" style="background:oklch(0.19 0.03 168)"></div>
+<div class="swname">Deep Forest</div><div class="swrole">Background</div>
+<div class="swcode">#051811</div><div class="swcode dim">oklch(0.19 0.03 168)</div></div><div class="sw"><div class="chip" style="background:oklch(0.23 0.032 168)"></div>
+<div class="swname">Panel Green</div><div class="swrole">Card / Surface</div>
+<div class="swcode">#0C221A</div><div class="swcode dim">oklch(0.23 0.032 168)</div></div><div class="sw"><div class="chip" style="background:oklch(0.78 0.17 155)"></div>
+<div class="swname">Monly Emerald</div><div class="swrole">Primary / CTA</div>
+<div class="swcode">#41D686</div><div class="swcode dim">oklch(0.78 0.17 155)</div></div><div class="sw"><div class="chip" style="background:oklch(0.93 0.18 88)"></div>
+<div class="swname">Signal Gold</div><div class="swrole">Accent</div>
+<div class="swcode">#FFDF31</div><div class="swcode dim">oklch(0.93 0.18 88)</div></div><div class="sw"><div class="chip" style="background:oklch(0.96 0.012 150)"></div>
+<div class="swname">Mist</div><div class="swrole">Foreground</div>
+<div class="swcode">#ECF4EE</div><div class="swcode dim">oklch(0.96 0.012 150)</div></div><div class="sw"><div class="chip" style="background:oklch(0.73 0.025 165)"></div>
+<div class="swname">Sage</div><div class="swrole">Muted text</div>
+<div class="swcode">#9AADA4</div><div class="swcode dim">oklch(0.73 0.025 165)</div></div><div class="sw"><div class="chip" style="background:oklch(0.32 0.03 170)"></div>
+<div class="swname">Hairline</div><div class="swrole">Border</div>
+<div class="swcode">#233830</div><div class="swcode dim">oklch(0.32 0.03 170)</div></div><div class="sw"><div class="chip" style="background:oklch(0.62 0.2 25)"></div>
+<div class="swname">Alert Red</div><div class="swrole">Destructive</div>
+<div class="swcode">#E64343</div><div class="swcode dim">oklch(0.62 0.2 25)</div></div></div>
+  <div class="panel mt"><h3>Gradient — Emerald to Gold</h3>
+  <div style="height:16mm;border-radius:12px;background:linear-gradient(135deg,oklch(0.78 0.17 155),oklch(0.93 0.18 88));margin:3mm 0"></div>
+  <p><b>135°, #41D686 → #FFDF31.</b> Reserved for the wordmark and single hero numerals — never CTAs. Never use it as a page background or behind body copy.</p></div>
+  <div class="panel mt"><h3>Usage ratio</h3>
+  <p>Roughly 70% deep forest background, 20% panel green surfaces, 7% mist text, 3% emerald/gold. Accent gold appears at most twice per screen.</p></div>
+  <div class="foot"><span>Colour</span><span>03</span></div>
+</div>
+
+<div class="page">
+  <div class="eyebrow">03 — Typography</div>
+  <h2>Sora &amp; Manrope</h2>
+  <div class="panel">
+    <div style="font-family:Sora;font-weight:800;font-size:30pt;letter-spacing:-.02em">Sora — Display</div>
+    <p>All headings, the wordmark, statistic numerals. Weights 600–800. Tracking −0.02em. Never below 14&nbsp;px.</p>
+    <div style="font-family:Manrope;font-weight:500;font-size:22pt;margin-top:6mm">Manrope — Body</div>
+    <p>Body copy, labels, table data, form input. Weights 400–900. Tabular numerals for all currency figures.</p>
+  </div>
+  <div class="panel mt"><table>
+  <tr><th>Token</th><th>Font / weight</th><th>Size</th><th>Use</th></tr>
+  <tr><td>Display</td><td>Sora 800</td><td>48–64px</td><td>Hero headline</td></tr>
+  <tr><td>H2</td><td>Sora 700</td><td>28–32px</td><td>Section titles</td></tr>
+  <tr><td>H3</td><td>Sora 600</td><td>18–20px</td><td>Panel titles</td></tr>
+  <tr><td>Body</td><td>Manrope 400</td><td>15–16px</td><td>Paragraphs</td></tr>
+  <tr><td>Label</td><td>Manrope 600, 0.2em, caps</td><td>12px</td><td>Eyebrows, field labels</td></tr>
+  <tr><td>Numeric</td><td>Sora 700, tabular</td><td>24–40px</td><td>Rates and totals</td></tr>
+  <tr><td>CTA</td><td>Manrope 900, caps, 0.025em</td><td>18px</td><td>Buttons</td></tr>
+  </table></div>
+  <div class="foot"><span>Typography</span><span>04</span></div>
+</div>
+
+<div class="page">
+  <div class="eyebrow">04 — Buttons</div>
+  <h2>Call to action</h2>
+  <div class="panel"><div class="row"><span class="cta">Open Monly</span><span class="cta">Create account</span><span class="cta ghost">See live rate</span></div>
+  <p style="margin-top:6mm">CTAs are the loudest element on any Monly screen. They are always <b>fully pill-shaped</b>, <b>uppercase</b>, set in <b>Manrope 900</b>, and filled with <b>solid Monly Emerald</b> — the gradient is never used on buttons.</p></div>
+  <div class="panel mt"><h3>Specification</h3><table>
+  <tr><th>Property</th><th>Value</th></tr>
+  <tr><td>Shape</td><td>border-radius 999px (full pill)</td></tr>
+  <tr><td>Case &amp; weight</td><td>UPPERCASE, font-weight 900</td></tr>
+  <tr><td>Tracking</td><td>0.025em</td></tr>
+  <tr><td>Font size</td><td>18px (1.125rem)</td></tr>
+  <tr><td>Vertical padding</td><td>14px top and bottom — 30% taller than a default control</td></tr>
+  <tr><td>Horizontal padding</td><td>28–32px</td></tr>
+  <tr><td>Primary fill</td><td>Solid Monly Emerald (#41D686), forest-green label — never the gradient</td></tr>
+  <tr><td>Secondary</td><td>Transparent, 1px hairline border, mist label</td></tr>
+  </table></div>
+  <div class="panel mt"><h3>Rules</h3><ul>
+  <li>One primary CTA per view; every other action is secondary or a text link.</li>
+  <li>Labels are 1–3 words, verb-first: OPEN MONLY, CREATE ACCOUNT, ADD TRANSACTION.</li>
+  <li><span class="bad">Don't</span> use rounded-rectangle, sentence-case, or thin-weight buttons.</li>
+  </ul></div>
+  <div class="foot"><span>Buttons</span><span>05</span></div>
+</div>
+
+<div class="page">
+  <div class="eyebrow">05 — Surfaces &amp; layout</div>
+  <h2>Composition</h2>
+  <div class="grid2">
+    <div class="panel"><h3>Panels</h3><p>Card green at 88% opacity, 1px hairline border, 24px radius, 8px backdrop blur and a deep soft shadow (0 24px 60px −30px black 80%). Padding 24–32px.</p></div>
+    <div class="panel"><h3>Background</h3><p>Fixed radial gradient from lit forest at top-left into deep forest. Never flat black, never light.</p></div>
+    <div class="panel"><h3>Radii</h3><p>Base 0.9rem. Panels 24px, inputs 12px, buttons full pill, chips full pill.</p></div>
+    <div class="panel"><h3>Spacing</h3><p>4px scale. Section rhythm 96px desktop / 56px mobile. Max content width 1120px.</p></div>
+  </div>
+  <div class="panel mt"><h3>Data display</h3><p>Currency values use Sora 700 with tabular numerals so digits never shift between refreshes. Rate deltas are emerald when up, alert red when down. Timestamps and refresh slots are set as uppercase labels in sage.</p></div>
+  <div class="panel mt"><h3>Voice</h3><p>Plain, precise, confident. Say the number and the time it was captured. No hype, no exclamation marks, no financial jargon. Spanish and English copy carry the same tone.</p></div>
+  <div class="foot"><span>Surfaces</span><span>06</span></div>
+</div>
+
+</body></html>
